@@ -17,13 +17,16 @@ import Footer from './components/Footer'
 function App() {
   return (
     <div>
-        <Intro1/>
-        <Footer/>
         <Nav/>
+        <Promo/> 
+        <Intro1/>
+        
+        
         <Intro2/>
         <Intro3/>
         <Intro4/>
-        <Promo/> 
+        <Footer/>
+        
     </div>
   );
 };
