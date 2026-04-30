@@ -5,10 +5,19 @@ import heroImg from './assets/hero.png'
 import './App.css'
 import Header from './Header'
  import Button from './Button'
+import avatar from './assets/avatar.jpg'
+
+
+const Logo=()=>{
+  return(
+  <img src={avatar}/>)
+}
 function App() {
 return (
 <div><Header name="kishan"/>
   <Button/>
+  <br/>
+  <Logo/>
   </div>)
 }
 

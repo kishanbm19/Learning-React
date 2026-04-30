@@ -10,13 +10,14 @@ import Intro2 from './components/Intro2'
 import Intro3 from './components/Intro3'
 import Intro4 from './components/Intro4'
 import Footer from './components/Footer'
-
+import Header from '../../react-app/src/Header'
 
 
 
 function App() {
   return (
     <div>
+        <Header/>
         <Nav/>
         <Promo/> 
         <Intro1/>
